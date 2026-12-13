@@ -1,4 +1,4 @@
-Software Developer based in An Giang, Vietnam. I daily-drive Arch + Hyprland and build small tools I actually use.
+Software Developer. I daily-drive Arch + Hyprland and build small tools I actually use.
 
 ```sh
 $ echo $SETUP
